@@ -6,31 +6,31 @@
     "nombre": "Eurobio Scientific",
     "ticker": "ALERS",
     "pestana": "Opas",
-    "motivo": "OPR 26,55 € hasta 18-dic con 90,14% del oferente; diferencial ~0,6%, arbitraje de plazo."
+    "motivo": "OPR 26,55 € hasta 18-dic con 90,14% del oferente; diferencial ~0,6%, retiro obligatorio previsto en enero."
    },
    {
     "nombre": "Irish Residential Properties REIT",
     "ticker": "IRES",
     "pestana": "Opas",
-    "motivo": "Barings 138,6 c igual al NTA; votación del scheme 18-dic; sin cotización."
+    "motivo": "Barings 138,6 c en efectivo; votación del scheme 18-dic, cierre previsto finales de enero."
    },
    {
     "nombre": "Diploma PLC",
     "ticker": "DPLM",
     "pestana": "Compounders",
-    "motivo": "FY26 ingresos +21%, ROATCE 25,3%; 8x EBIT en el techo del libro."
+    "motivo": "FY26 ingresos 1.840,3 M£ (+21%), ROATCE 25,3%; 8x EBIT en el techo del libro."
    },
    {
-    "nombre": "Halma",
-    "ticker": "HLMA",
-    "pestana": "Seilern / Compounders",
-    "motivo": "H1 26/27 margen EBIT 24,1%, 6 compras por 516 M£; ROTIC ~16%."
+    "nombre": "Guidewire",
+    "ticker": "GWRE",
+    "pestana": "Seilern",
+    "motivo": "Novedad: 1T FY27 ingresos +15%, ARR 1.262 M$ (+19%); guía de ingresos recortada."
    },
    {
     "nombre": "Technology One",
     "ticker": "TNE",
     "pestana": "ROIC-WACC",
-    "motivo": "Rank 3, spread 64,7%, prioridad alta; datos sin revisar esta semana."
+    "motivo": "Rank 3, spread 64,7%; novedad: FY26 beneficio antes de impuestos +20%, ARR +18%; ROIC/WACC nuevos sin confirmar."
    }
   ]
  }
